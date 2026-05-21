@@ -1,0 +1,15 @@
+[project]
+name = "meeting-intelligence-pipeline"
+version = "0.1.0"
+description = "Transcript-first meeting intelligence pipeline with role identification and deterministic multi-agent summaries."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Peize Li" }]
+dependencies = []
+
+[project.scripts]
+meeting-intel = "meeting_intel.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["meeting_intel*"]

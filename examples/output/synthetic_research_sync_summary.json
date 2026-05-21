@@ -1,0 +1,94 @@
+{
+  "title": "Synthetic Research Tool Release Sync",
+  "participants": [
+    {
+      "name": "Aki",
+      "role": "Project Lead",
+      "evidence": [
+        "explicit role hint: Project Lead",
+        "language cue: pipeline",
+        "language cue: decision"
+      ]
+    },
+    {
+      "name": "Jordan",
+      "role": "Engineer",
+      "evidence": [
+        "explicit role hint: Engineer",
+        "language cue: script, parser",
+        "language cue: export"
+      ]
+    },
+    {
+      "name": "Mina",
+      "role": "Researcher",
+      "evidence": [
+        "explicit role hint: Researcher",
+        "language cue: script",
+        "language cue: decision"
+      ]
+    },
+    {
+      "name": "Sam",
+      "role": "Coordinator",
+      "evidence": [
+        "explicit role hint: Coordinator",
+        "language cue: release",
+        "language cue: follow-up"
+      ]
+    }
+  ],
+  "context": [
+    "Goal: decide the v0.1 boundary for the public meeting intelligence pipeline and keep the example fully synthetic. (Aki, 00:00)",
+    "What output formats do we need for the first release? (Sam, 00:03)",
+    "Decision: keep the v0.1 demo transcript-only and document audio adapters as future work. (Aki, 00:04)"
+  ],
+  "decisions": [
+    {
+      "text": "keep the v0.1 demo transcript-only and document audio adapters as future work",
+      "speaker": "Aki",
+      "timestamp": "00:04"
+    },
+    {
+      "text": "include validation that blocks local paths, credentials, real emails, phone numbers, and private workspace files",
+      "speaker": "Aki",
+      "timestamp": "00:10"
+    }
+  ],
+  "action_items": [
+    {
+      "owner": "Mina",
+      "task": "add a synthetic transcript fixture",
+      "due": "Friday",
+      "source": "Mina, 00:05"
+    },
+    {
+      "owner": "Jordan",
+      "task": "implement Markdown and JSON exporters",
+      "due": "Friday",
+      "source": "Jordan, 00:06"
+    },
+    {
+      "owner": "Sam",
+      "task": "review the README privacy boundary",
+      "due": "Monday",
+      "source": "Sam, 00:07"
+    }
+  ],
+  "risks": [
+    {
+      "text": "Risk: role inference is heuristic, so the summary must show evidence and require manual review.",
+      "speaker": "Jordan",
+      "timestamp": "00:08"
+    },
+    {
+      "text": "The context agent should preserve decisions and uncertainty without inventing missing experiment status.",
+      "speaker": "Mina",
+      "timestamp": "00:09"
+    }
+  ],
+  "questions": [
+    "What output formats do we need for the first release? (Sam, 00:03)"
+  ],
+  "follow_up_draft": "Subject: Follow-up: Synthetic Research Tool Release Sync\n\nHi team,\n\nHere is the draft follow-up from the meeting.\n\nAction items:\n- Mina: add a synthetic transcript fixture. Due: Friday.\n- Jordan: implement Markdown and JSON exporters. Due: Friday.\n- Sam: review the README privacy boundary. Due: Monday.\n\nItems to review:\n- Risk: role inference is heuristic, so the summary must show evidence and require manual review. (Jordan, 00:08)\n- The context agent should preserve decisions and uncertainty without inventing missing experiment status. (Mina, 00:09)\n\nPlease review the notes before sharing them as a final record."
+}
