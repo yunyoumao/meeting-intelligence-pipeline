@@ -13,6 +13,8 @@ It is designed as a public-safe reference project: no real meetings, no recordin
 - Exports Markdown and JSON summaries.
 - Includes synthetic examples and public asset validation.
 
+The v0.1 action-item extractor is deliberately heuristic. It works best with explicit transcript language such as `Action: Mina will ... by Friday`; ambiguous or multilingual meeting notes still need manual review.
+
 ## Pipeline
 
 ```mermaid
